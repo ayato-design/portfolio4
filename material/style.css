@@ -529,7 +529,7 @@ footer {
         position: fixed;
         inset: 0;
         z-index: 99;
-        background: #E6E6E6;
+        background: #E6E6E6 url('hamburger.png') no-repeat center/cover;
         transform: translateY(-100%);
         visibility: hidden;     /* 閉じている間はTabで入れないように */
         opacity: 1;
