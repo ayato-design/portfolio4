@@ -4,6 +4,9 @@
 /* GoogleFonts */
 @import url('https://fonts.googleapis.com/css2?family=Lovers+Quarrel&family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&family=Orbitron:wght@400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
+/* Font Awesome */
+@import url('https://use.fontawesome.com/releases/v7.3.0/css/all.css');
+
 /* 全体 */
 body {
     background: #E6E6E6;
@@ -554,6 +557,14 @@ footer {
     .sm_nav_menu li, .hero_small .sm_nav_menu li {
         border-bottom: 1px solid #000000;
         padding: 10px;
+    }
+    .sm_nav_menu li a::before, .hero_small .sm_nav_menu li a::before {
+        position: absolute;
+        right: 8%;
+        font-family: "FontAwesome";
+        font-weight: 900;
+        content: '\f105';
+        color: #000000;
     }
     .sm_nav_menu a, .hero_small .sm_nav_menu a {
         color: #000000;
