@@ -575,7 +575,6 @@ footer {
         background: #FFFFFF;
         color: #000000;
         transition: background 1s;
-        opacity: 0.5;
     }
     .hero, .hero_small {
         height: auto;
