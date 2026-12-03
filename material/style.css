@@ -551,6 +551,9 @@ footer {
         position: relative;
         padding: 0 5%;
     }
+    .sm_nav h1 , .hero_small .sm_nav_menu h1 {
+        padding: 30px;
+    }
     .sm_nav h1 a, .hero_small .sm_nav_menu h1 a {
         color: #000000;
     }
